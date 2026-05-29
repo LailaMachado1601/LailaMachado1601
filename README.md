@@ -1,7 +1,7 @@
-## Hi there 👋
+##Hi there 👋
 
 <!--
-**LailaMachado1601/LailaMachado1601** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+LailaMachado1601/LailaMachado1601** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
